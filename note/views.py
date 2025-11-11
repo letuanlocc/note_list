@@ -14,4 +14,3 @@ class NoteViewSet(viewsets.ModelViewSet):
         # Gắn user hiện tại vào note khi tạo mới
         serializer.save(user=self.request.user)
     
-# Create your views here.
